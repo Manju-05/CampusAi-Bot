@@ -1,0 +1,33 @@
+{
+  "dataset_size": 62,
+  "retrieval": {
+    "questions_evaluated": 22,
+    "recall@5": 1.0,
+    "precision@5": 0.5,
+    "mrr": 0.9773,
+    "ndcg@5": 0.9649,
+    "avg_retrieval_ms": 607.4,
+    "p95_retrieval_ms": 962.595,
+    "api_failure_rate": 0.0
+  },
+  "sql_analytics": {
+    "semester_trend_rows": 8,
+    "cse_trend_rows": 8,
+    "top_failure_subjects": 5,
+    "departments_analyzed": 8,
+    "cse_below_75_count": 11,
+    "aiml_faculty_count": 2,
+    "all_checks_passed": true
+  },
+  "end_to_end": {
+    "evaluated": 15,
+    "avg_latency_ms": 3589.2,
+    "p95_latency_ms": 7536.283,
+    "api_failure_rate": 0.4,
+    "estimated_output_tokens": 619,
+    "route_accuracy": 1.0,
+    "correctness_rate": 1.0,
+    "citation_accuracy": 1.0,
+    "hallucination_rate": 0.0
+  }
+}

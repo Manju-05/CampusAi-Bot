@@ -1,0 +1,18 @@
+SIGMA INSTITUTE OF TECHNOLOGY - LABORATORY POLICY
+
+1. Safety & Dress Code
+- Closed-toe shoes are mandatory in all engineering, chemistry, and hardware laboratories.
+- Lab coats and safety goggles are compulsory in Mechanical, Civil, Chemistry, and EEE high-voltage labs.
+- Food, beverages, and loose bags are not permitted near lab benches or server racks.
+
+2. Lab Attendance & Record Submission
+- Students must maintain at least 80% attendance in practical lab sessions to appear for end-semester practical exams.
+- Experiment observation records must be signed by the lab instructor within 7 days of performing the experiment.
+
+3. Equipment Handling & Damage Liability
+- Students must inspect equipment before use and report any pre-existing fault to the lab assistant immediately.
+- Negligent damage to glassware, microcontrollers, or lab instruments will be billed at actual replacement cost to the responsible student or lab group.
+
+4. Computer & GPU Lab Access
+- The Central AI/GPU Computing Lab is open Monday to Saturday from 8:30 AM to 8:00 PM.
+- Final-year project teams may request extended lab access until 10:00 PM with written approval from their project guide and HOD.

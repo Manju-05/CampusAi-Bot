@@ -1,0 +1,12 @@
+SIGMA INSTITUTE OF TECHNOLOGY - IT, WI-FI & PORTAL POLICY
+
+1. Campus Wi-Fi Access
+- Every enrolled student and faculty member receives credentials for the 'Sigma-Campus' Wi-Fi network, supporting up to 2 registered devices per user.
+- Peer-to-peer torrenting, crypto mining, and unauthorized port scanning on campus networks are blocked and subject to account suspension.
+
+2. Official Email & ERP Portal
+- Official campus email (@sigma.edu) is mandatory for all academic, placement, and examination communications.
+- ERP/LMS password resets can be requested through the IT Helpdesk portal or in person at the Server Room (Block A, Room 104) with a valid ID card.
+
+3. Software & Cloud Credits
+- Students enrolled in CSE, AIML, Data Science, and Cyber Security receive institutional GitHub Education and cloud lab sandbox access for coursework.
