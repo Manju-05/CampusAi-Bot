@@ -1,5 +1,7 @@
 # Campus AI Assistant
 
+**Live Demo:** [https://sigmacampusai.duckdns.org](https://sigmacampusai.duckdns.org)
+
 A full-stack **Agentic RAG + SQL** campus chatbot built with **LangGraph**, **Google Gemini**, **ChromaDB**, **SQLite**, **LangSmith**, **FastAPI**, and **React (Vite)**.
 
 It answers natural-language questions across **10 campus policy documents**, **400 students (8 branches)**, **17 faculty members**, **24 subjects**, **enrollments**, and **historical semester performance**—with real-time token streaming, self-correcting retrieval, inline citations, and confidence-aware responses.
@@ -216,6 +218,8 @@ python -m eval.evaluate --with-llm --limit 15
 ---
 
 ## Deployment (AWS EC2 Free Tier)
+
+**Live URL:** [https://sigmacampusai.duckdns.org](https://sigmacampusai.duckdns.org) *(AWS EC2 Ubuntu + Nginx + `systemd` + DuckDNS + Let's Encrypt HTTPS)*
 
 1. Launch an **Ubuntu 24.04 LTS** `t2.micro` or `t3.micro` instance with HTTP (`80`), HTTPS (`443`), and SSH (`22`) open.
 2. Add a **2 GB swap file** to protect 1 GB RAM during `pip install` / `npm run build`.
